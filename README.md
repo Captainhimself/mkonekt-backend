@@ -53,24 +53,6 @@ Default test users:
 php artisan serve --host=0.0.0.0 --port=8000
 ```
 
-Find your laptop IP:
-
-```bash
-hostname -I | awk '{print $1}'
-```
-
-In Flutter, change:
-
-```dart
-static const baseUrl = 'https://api.mkonekt.mcgt.co.tz/api/v1';
-```
-
-to:
-
-```dart
-static const baseUrl = 'http://YOUR_LAPTOP_IP:8000/api/v1';
-```
-
 Example:
 
 ```dart
